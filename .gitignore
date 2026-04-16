@@ -1,0 +1,73 @@
+# --- Build trees & CMake ---
+build/
+build-conan/
+build-conan2/
+build*/
+cmake-build-*/
+out/
+out-build/
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+CMakeScripts/
+Testing/
+_deps/
+
+# CMake user presets (local; Conan often generates CMakePresets under build/)
+CMakeUserPresets.json
+
+# Clang / tooling
+compile_commands.json
+.cache/
+
+# --- Conan (local cache or output-folder inside repo) ---
+.conan2/
+.conan/
+
+# --- IDE / editors ---
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# --- Compiler outputs ---
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.so.*
+*.dylib
+
+# --- Generated app output (CLI / SVG export) ---
+/layout.json
+/layout.svg
+/out.svg
+output.svg
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Python (Conanfile) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.temp
+*~
